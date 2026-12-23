@@ -10,9 +10,7 @@ public final class Artist {
     }
 
     public String getName() { return name; }
-
     public String getGenre() { return genre; }
-
     public int getDebutYear() { return debutYear; }
 
     public boolean isActiveIn(int year) {
