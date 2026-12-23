@@ -36,6 +36,8 @@ An Artist has final fields and no setters. Getting a reference to the artist let
 
 The hollow diamond represents aggregation. A song can exist before either playlist and can stay in Evening after it leaves Morning. Each song points to one artist, and several songs can point to that same artist.
 
+There weren't any troubles in making code, cause all problem found asked by ChatGPT, then was fixed.
+
 ## 4. AI use
 
-ChatGPT helped to make me understand how to create assignment in github, where to add files and make commits
+ChatGPT helped to make me understand how to create assignment in github, where to add files, make commits and fix bugs in code.
